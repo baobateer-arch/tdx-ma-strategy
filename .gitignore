@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Data files (too large for git)
+*.json
+*.csv
+*.tar.gz
+*.zip
+*.db
+*.sqlite
+data/
+export_csvs/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.local
+config_local.py
+
+# Type checking
+.mypy_cache/
+.pytest_cache/
+htmlcov/
+.coverage
